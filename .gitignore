@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+/media/
+/backend/media/
+/backend/staticfiles/
+/web/node_modules/
+/web/.next/
+/web/next-env.d.ts
+/web/*.tsbuildinfo
+/web/playwright-report/
+/web/test-results/
